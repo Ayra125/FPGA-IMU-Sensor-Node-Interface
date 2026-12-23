@@ -159,3 +159,7 @@ vivado -mode batch -source scripts/create_project.tcl
                                                  v
                                              Laptop
 ```
+
+## License
+
+Original RTL, testbenches and scripts by the repository owner are covered by [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). See the license for exclusions.
